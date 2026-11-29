@@ -1,0 +1,63 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://brasilapi.com.br/api/taxas/v1/cdi
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Host:
+      - brasilapi.com.br
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 29 Nov 2026 20:39:31 GMT
+      Content-Type:
+      - application/json; charset=utf-8
+      Content-Length:
+      - '28'
+      Connection:
+      - keep-alive
+      Access-Control-Allow-Origin:
+      - "*"
+      Age:
+      - '197'
+      Cache-Control:
+      - max-age=0, public
+      Etag:
+      - '"dwgrhyss76s"'
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=63072000
+      X-Matched-Path:
+      - "/api/taxas/v1/[sigla]"
+      X-Vercel-Cache:
+      - HIT
+      X-Vercel-Id:
+      - pdx1::sfo1::nllj6-1795984771812-61c26e56b2b6
+      Cf-Cache-Status:
+      - DYNAMIC
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sEBSUSnavzwCZWmVJkxhnl0hLQc6zoDoEKe9PeaLmXhEsq4Jekji%2FP5E00pAixxWsV6xL02vhoaI7BrCI07H1Uv6s2%2BSCsuKBhL84XpiXNgcFXxleRxlbd77mNoTqUIvpRIx"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Cf-Ray:
+      - a6246c17cbcd9314-PDX
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: UTF-8
+      string: '{"nome":"CDI","valor":13.65}'
+  recorded_at: Sun, 29 Nov 2026 20:39:31 GMT
+recorded_with: VCR 6.4.0

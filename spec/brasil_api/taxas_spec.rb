@@ -16,6 +16,12 @@ RSpec.describe BrasilAPI::Taxas do
       end
     end
 
+    it "returns cdi" do
+      VCR.use_cassette("taxas/find_by_name/cdi") do
+        expect(described_class.find_by_name("cdi")).to include("nome" => "CDI", "valor" => 13.65)
+      end
+    end
+
     it "raises not found" do
       VCR.use_cassette("taxas/find_by_name/not_found") do
         expect { described_class.find_by_name("NAOEXISTE") }.to raise_error(BrasilAPI::NotFound)
