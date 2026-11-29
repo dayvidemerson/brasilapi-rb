@@ -17,13 +17,13 @@ RSpec.describe BrasilAPI::CPTEC do
     end
 
     it "returns an array" do
-      VCR.use_cassette("cvm/all/success") do
+      VCR.use_cassette("cptec/all/success") do
         expect(described_class.all).to be_a(Array)
       end
     end
 
     it "returns 'São Félix do Piauí'" do
-      VCR.use_cassette("cvm/all/success") do
+      VCR.use_cassette("cptec/all/success") do
         expect(described_class.all).to include(sao_felix_do_piaui)
       end
     end
