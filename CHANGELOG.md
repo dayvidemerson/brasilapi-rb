@@ -1,5 +1,13 @@
 ## [Unreleased]
 
+## [0.9.1] - 2026-11-29
+
+### CPTEC
+- `BrasilAPI::CPTEC.weekly_weather_by_coordinates(latitude, longitude)`: previsão da cidade mais próxima, com até 7 dias
+
+### Taxas
+- Cassette de `GET /api/taxas/v1/cdi` regravada: a rota volta a responder 200 (por exemplo `{"nome":"CDI","valor":13.65}`)
+
 ## [0.9.0] - 2026-10-20
 
 ### DDD
